@@ -29,16 +29,16 @@
       "texto": "años como abogado in-house"
     },
     {
-      "valor": "15+",
-      "texto": "proveedores internacionales con los que negocié contratos"
+      "valor": "6",
+      "texto": "herramientas legal tech propias en funcionamiento"
     },
     {
       "valor": "4",
-      "texto": "sectores: juego en línea, energía solar, construcción e inmobiliario"
+      "texto": "sectores: inmobiliario, construcción, tecnología y energía"
     },
     {
-      "valor": "2",
-      "texto": "idiomas de negociación: español e inglés"
+      "valor": "100 %",
+      "texto": "precio fijo y por escrito antes de empezar"
     }
   ],
   "areas": [
@@ -47,10 +47,10 @@
       "titulo": "Contratos comerciales e internacionales",
       "descripcion": "Revisión, redacción y negociación de contratos con proveedores nacionales y del exterior.",
       "puntos": [
-        "Licencias de software y servicios",
-        "Retenciones, gross-up y pagos al exterior",
+        "Compraventa, arrendamiento y prestación de servicios",
+        "Licencias de software y servicios tecnológicos",
         "Agencia comercial, corretaje y distribución",
-        "Ley aplicable, arbitraje y responsabilidad"
+        "Cláusulas de responsabilidad, garantías y arbitraje"
       ]
     },
     {
@@ -76,17 +76,6 @@
       ]
     },
     {
-      "etiqueta": "Proyectos",
-      "titulo": "Energía y minería",
-      "descripcion": "La parte legal de un proyecto, desde el predio hasta la ejecución.",
-      "puntos": [
-        "Arrendamientos de largo plazo y servidumbres",
-        "Permisos ante CREG, UPME y ANLA",
-        "Suelo, subsuelo y títulos mineros",
-        "Trámites ante la Agencia Nacional de Minería"
-      ]
-    },
-    {
       "etiqueta": "Personas",
       "titulo": "Consumidor financiero",
       "descripcion": "Tus derechos frente a bancos, tiendas y empresas de cobranza.",
@@ -102,31 +91,47 @@
       "titulo": "Regulación y datos",
       "descripcion": "Lo que debe cuidar una empresa regulada o que trata datos personales.",
       "puntos": [
-        "Juego en línea: Coljuegos y MinTIC",
         "SAGRILAFT y anticorrupción",
         "Transferencia internacional de datos"
+      ]
+    },
+    {
+      "etiqueta": "Proyectos",
+      "titulo": "Energía y minería",
+      "descripcion": "La parte legal de un proyecto, desde el predio hasta la ejecución.",
+      "puntos": [
+        "Arrendamientos de largo plazo y servidumbres",
+        "Permisos ante CREG, UPME y ANLA",
+        "Suelo, subsuelo y títulos mineros",
+        "Trámites ante la Agencia Nacional de Minería"
       ]
     }
   ],
   "trayectoria": [
     {
       "anio": "2026",
-      "periodo": "Feb – Sep",
-      "cargo": "Abogado Senior II · Aquila Global Group S.A.S. (Wplay.co)",
+      "periodo": "Oct 2026 – hoy",
+      "cargo": "Abogado independiente · Camilo Zapata · El Jurisconsultor",
       "logros": [
-        "Negocié contratos de licencia de software y servicios con más de 15 proveedores internacionales de juego, en inglés y español.",
-        "Armé el playbook para negociar con proveedores extranjeros: GGR, tasa de cambio, retención en la fuente y gross-up, responsabilidad e indemnidades.",
-        "Revisé cumplimiento frente a Coljuegos, MinTIC y DIAN, con cláusulas de SAGRILAFT, anticorrupción, datos personales y arbitraje."
+        "Asesoro a personas y empresas en contratos, sociedades, inmuebles, tutelas y derechos de petición, con precio fijo y respuesta por escrito.",
+        "Hago estudios de títulos y minutas para crédito de vivienda como aliado externo de una firma del sector.",
+        "Diseño y programo herramientas legal tech propias: revisión de contratos con IA, debida diligencia de contrapartes, vigilancia de procesos judiciales y control de términos."
+      ]
+    },
+    {
+      "anio": "2026",
+      "periodo": "Feb – Sep 2026",
+      "cargo": "Abogado Senior · Sector de tecnología y entretenimiento",
+      "logros": [
+        "Asesoría contractual y de cumplimiento regulatorio."
       ]
     },
     {
       "anio": "2025",
       "periodo": "Abr 2025 – Ene 2026",
-      "cargo": "Coordinador Jurídico · Acema Ingeniería S.A.S.",
+      "cargo": "Coordinador jurídico · Sector energía",
       "logros": [
-        "Llevé la parte legal de proyectos solares desde la consecución de predios hasta la ejecución (CREG, UPME, ANLA).",
-        "Negocié arrendamientos a 25 años y servidumbres, e hice estudios de títulos y saneamiento de predios.",
-        "Coordiné un equipo que pasó de dos a cuatro abogados e implementé firma electrónica y SAGRILAFT."
+        "Apoyo jurídico en predios, contratos y cumplimiento de proyectos."
       ]
     },
     {
