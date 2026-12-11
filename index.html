@@ -305,6 +305,23 @@ footer b{color:var(--cream)}
 .lb-box img{width:100%;border-radius:10px;border:1px solid var(--line)}
 .lb-acts{display:flex;flex-wrap:wrap;gap:10px}
 .lb-acts .btn{flex:1 1 180px}
+
+/* VIVO */
+.pg-off{display:none!important}
+#links a.on{color:var(--gold,#E8C374)}
+.pg-in{animation:pgin .45s ease}
+@keyframes pgin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+.vbg{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.vbg video,.vbg img{width:100%;height:100%;object-fit:cover;filter:saturate(.85)}
+.vbg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,15,34,.86),rgba(9,15,34,.93))}
+.hero .vbg::after{background:linear-gradient(90deg,rgba(9,15,34,.94) 0%,rgba(9,15,34,.80) 55%,rgba(9,15,34,.70) 100%)}
+.has-vbg>.w{position:relative;z-index:1}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+.card,.post,.bio-card,.step,.edu>div,.hero-card{transition:transform .25s ease,box-shadow .25s ease,border-color .25s}
+.card:hover,.post:hover,.step:hover,.edu>div:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(0,0,0,.35);border-color:rgba(232,195,116,.45)}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body>
@@ -374,6 +391,7 @@ footer b{color:var(--cream)}
 <nav class="nav" aria-label="Principal"><div class="w">
   <a class="brand" href="#inicio"><img src="img/cz-logo.png" alt=""><span data-t="perfil.nombre">Camilo Zapata</span></a>
   <div class="links" id="links">
+    <a href="#inicio">Inicio</a>
     <a href="#catalogo" data-hub="servicios">Servicios</a>
     <a href="#catalogo" data-hub="software">Software Legal Tech</a>
     <a href="#catalogo" data-hub="coaching">Coaching</a>
@@ -385,7 +403,7 @@ footer b{color:var(--cream)}
   <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="links"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div></nav>
 
-<header class="hero" id="inicio"><div class="w hero-grid">
+<header class="has-vbg hero" id="inicio"><div class="vbg" aria-hidden="true"><img src="bg/empresas.jpg" alt=""><video data-src="bg/empresas.mp4" muted loop playsinline poster="bg/empresas.jpg"></video></div><div class="w hero-grid">
   <div>
     <span class="eyebrow">Disponible hoy · Medellín y todo Colombia</span>
     <h1>Tu tema legal, <em>claro y con precio fijo.</em></h1>
@@ -417,7 +435,7 @@ footer b{color:var(--cream)}
 
 <section class="strip" aria-label="En cifras"><div class="w"><div class="nums" id="cifras"></div></div></section>
 
-<section class="band" id="catalogo"><div class="w">
+<section class="has-vbg band" id="catalogo"><div class="vbg" aria-hidden="true"><img src="bg/tech.jpg" alt=""><video data-src="bg/tech.mp4" muted loop playsinline poster="bg/tech.jpg"></video></div><div class="w">
   <div class="head">
     <span class="kicker">Oferta con alcance y precio claros</span>
     <h2>Servicios, software y acompañamiento</h2>
@@ -545,7 +563,7 @@ footer b{color:var(--cream)}
   </div>
 </div></section>
 
-<section class="band" id="trayectoria"><div class="w">
+<section class="has-vbg band" id="trayectoria"><div class="vbg" aria-hidden="true"><img src="bg/personas.jpg" alt=""><video data-src="bg/personas.mp4" muted loop playsinline poster="bg/personas.jpg"></video></div><div class="w">
   <div class="head"><span class="kicker">Firma y trayectoria</span><h2>Quién te atiende</h2></div>
   <div class="firm-grid">
     <div>
@@ -578,7 +596,7 @@ footer b{color:var(--cream)}
   </div>
 </div></section>
 
-<section class="band" id="contacto"><div class="w contact">
+<section class="has-vbg band" id="contacto"><div class="vbg" aria-hidden="true"><img src="bg/inmuebles.jpg" alt=""><video data-src="bg/inmuebles.mp4" muted loop playsinline poster="bg/inmuebles.jpg"></video></div><div class="w contact">
   <div>
     <div class="head"><span class="kicker">Contacto directo</span><h2>Hablemos de tu caso</h2><p class="sub" data-t="perfil.cobertura"></p></div>
     <div class="steps">
@@ -818,5 +836,20 @@ footer b{color:var(--cream)}
   }
 })();
 </script>
+<script>/* VIVO */(function(){var slow=navigator.connection&&navigator.connection.saveData;
+document.querySelectorAll('.vbg video').forEach(function(v){var im=v.previousElementSibling;if(slow)return;v.src=v.dataset.src;v.addEventListener('playing',function(){im.style.display='none'});
+new IntersectionObserver(function(e){e.forEach(function(x){x.isIntersecting?v.play().catch(function(){}):v.pause()})},{threshold:.05}).observe(v.parentNode)});
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+document.querySelectorAll('.band .head,.card,.post,.bio-card,.tl>*,.edu>div,.step,.faq details').forEach(function(el){el.classList.add('rv');io.observe(el)});})();</script>
+<script>/* PESTANAS */(function(){
+var G={inicio:['#inicio','.strip'],catalogo:['#catalogo'],recursos:['#recursos'],trayectoria:['#trayectoria'],preguntas:['#preguntas','#contacto'],contacto:['#preguntas','#contacto']};
+var all=[];Object.keys(G).forEach(function(k){G[k].forEach(function(q){var e=document.querySelector(q);if(e&&all.indexOf(e)<0)all.push(e)})});
+function show(k,top){var on=G[k].map(function(q){return document.querySelector(q)});
+all.forEach(function(e){var v=on.indexOf(e)>=0;e.classList.toggle('pg-off',!v);if(v){e.classList.remove('pg-in');void e.offsetWidth;e.classList.add('pg-in');e.querySelectorAll('.rv').forEach(function(r){r.classList.add('in')})}});
+document.querySelectorAll('#links a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+k&&(!a.dataset.hub||a.dataset.hub===window.__hub))});
+if(top)window.scrollTo({top:0});}
+window.showPage=show;var og=window.goHub;if(og)window.goHub=function(h){show('catalogo',false);return og.apply(this,arguments)};
+document.addEventListener('click',function(ev){var a=ev.target.closest('a[href^="#"]');if(!a)return;var k=a.getAttribute('href').slice(1);if(!G[k])return;window.__hub=a.dataset.hub;show(k,true);},true);
+var h=location.hash.slice(1);show(G[h]?h:'inicio',false);})();</script>
 </body>
 </html>
